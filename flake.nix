@@ -33,6 +33,25 @@
               outputName = "workMac";
             };
           };
+
+          oxide = home-manager.lib.homeManagerConfiguration {
+            inherit pkgs;
+
+            modules = [
+              ./home.nix
+              ./packages/common.nix
+              ./packages/nvim.nix
+              ./packages/tmux.nix
+              ./packages/zsh.nix
+              ./packages/starship.nix
+            ];
+
+            extraSpecialArgs = {
+              username = "ubuntu";
+              homeDirectory = "/home/ubuntu";
+              outputName = "oxide";
+            };
+          };
         };
       });
 }
