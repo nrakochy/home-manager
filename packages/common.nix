@@ -128,7 +128,7 @@
     nix-prefetch-git
     nil
     nixd
-    nixpkgs-fmt
+    nixfmt
 
     # Misc
     ponysay
