@@ -40,6 +40,7 @@
             modules = [
               ./home.nix
               ./packages/common.nix
+              ./packages/linux.nix
               ./packages/nvim.nix
               ./packages/tmux.nix
               ./packages/zsh.nix

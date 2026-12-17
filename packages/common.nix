@@ -75,6 +75,7 @@
     nmap
     grpcurl
     oxide-rs
+    quint
 
     # kubernetes
     helmfile-wrapped

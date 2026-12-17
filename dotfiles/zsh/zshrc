@@ -130,3 +130,11 @@ eval "$(direnv hook zsh)"
 
 # Source work-specific config
 [[ -f ~/.zshrc.local ]] && source ~/.zshrc.local
+
+export PATH="/home/ubuntu/bin:$PATH"
+
+# >>> dx >>>
+if command -v dx >/dev/null 2>&1 && dx env >/dev/null 2>&1; then
+  eval "$(dx env </dev/null 2>/dev/null)"
+fi
+# <<< dx <<<
